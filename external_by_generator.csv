@@ -1,0 +1,10 @@
+generator,task,n,Word,Dual,V52R
+deepseek,direct_rewrite,52,0,0,0
+deepseek,notes,52,0,0,0
+gemma,direct_rewrite,52,0,0,0
+gemma,notes,52,0,0,0
+llama,direct_rewrite,52,0,0,0
+llama,notes,52,0,0,0
+qwen,direct_rewrite,52,1,0,2
+qwen,notes,52,0,0,0
+source,source,52,0,0,0
