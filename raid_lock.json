@@ -1,0 +1,10 @@
+{
+  "raid_plan.md": "8e27bf3baed7ca366b2208f70a9cc653449e883fb3d7bcec81edfe77b88e88c5",
+  "raid_manifest.csv": "752572d65c56f6d8130cb402f2b86cd103b60b0d6ecdc3e61fb43e676694333b",
+  "new_cuts.json": "86882dda3adf42a281331652fe2e4059b7961860e0f8de90d323bd3318912f88",
+  "refined.joblib": "746b2a1e80e5ed1d1c28b7f0f963a38af24c0e6815ffc9a3a20b554b81e92194",
+  "adapter.joblib": "a319723eec717f292e3007759887d96ce3edf49c26097f87b843b4e3fbf6ccc7",
+  "raid_panel.py": "5a85836e4ba16b09d401b7e65b5ccfb777588cd931a71ed91dca316979a0876e",
+  "raid_score.py": "90754263c95fdcdb2b088e436e0ffdd2eb59a56c7da85ee377bb758e50174b12",
+  "encoder.py": "cb80a8b651a0d9ccb8534a23a598072beb17babe87102f9759ffe7fb381c1df7"
+}

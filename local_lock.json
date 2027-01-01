@@ -1,0 +1,18 @@
+{
+  "hashes": {
+    "local_plan.md": "f58fb35cba01b670cf16fb7f254534928f32945ac8d69f3ba1f6bb020ed6c2b5",
+    "local_run.py": "38aaa59acb122f7bf2676d7babf333dedd5fbd0fbc06b95cee8112c81e6857b4",
+    "extra_manifest.csv": "38124ece37f14a06b912891f7d4d7965bf66b2845d5b2cf7a17a9afd8bd8ce6a",
+    "raid_margins.csv": "29dd3715a0bff5437156887aa245088de0c4f1044c797526419e2af694676fad",
+    "probe_test.csv": "29e6ab6f6ddf0d3c56c9526f50bc7144cdbe43a5014c1e3aa34e283e0c65e027",
+    "raid_lock.json": "cd57095b1a57a9000109fe8766c32f1534ac0ace9783a8648e1b81ab02e96202"
+  },
+  "cuts": {
+    "V52": 4.371884664324159,
+    "Word": 7.214745860148799,
+    "Dual": 6.713912051793818,
+    "Compact": 6.525021174220165,
+    "V52R": 5.29376190519566,
+    "Distil": 2.9204928403287225
+  }
+}
