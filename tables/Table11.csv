@@ -1,0 +1,5 @@
+Generator,Gained,Lost,Change (pp),Raw p,Holm p
+ChatGPT,19,5,2.00,0.0066,0.0132
+GPT-4,41,2,5.57,<0.0001,<0.0001
+Llama,5,2,0.43,0.4531,0.4531
+Mistral,71,4,9.57,<0.0001,<0.0001

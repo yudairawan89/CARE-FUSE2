@@ -1,0 +1,8 @@
+Source or transformation,n,Word (%),Dual (%),CARE-Fuse (%)
+SAGE source,589,0.00,0.00,0.00
+DeepSeek,589,0.51,0.34,0.68
+Gemini,589,1.53,1.19,2.89
+Grok,589,0.00,0.00,0.00
+SciDet source,52,0.00,0.00,0.00
+SciDet notes,208,0.00,0.00,0.00
+SciDet rewrite,208,0.48,0.00,0.96

@@ -1,0 +1,6 @@
+Comparator,Gained,Lost,Δ (pp),95% interval (pp),Exact p
+Base,670,1,55.75,52.92 to 58.58,<0.001
+Hybrid,1021,0,85.08,83.08 to 87.08,<0.001
+XGBoost,971,0,80.92,78.67 to 83.08,<0.001
+Logistic,192,6,15.50,13.42 to 17.58,<0.001
+Dual SVM,66,8,4.83,3.50 to 6.25,<0.001

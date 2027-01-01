@@ -1,0 +1,7 @@
+Detector,Local TP,Local FP,TP at 6 FP,Recall (%)
+XGBoost,162,4,236,19.67
+Base,464,3,580,48.33
+Word SVM,1072,2,1136,94.67
+Char. SVM,1051,5,1084,90.33
+Dual SVM,1075,2,1133,94.42
+CARE-Fuse,1133,2,1168,97.33
